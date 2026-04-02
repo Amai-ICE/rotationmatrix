@@ -8,3 +8,9 @@
 /dataSources.local.xml
 # エディターベースの HTTP クライアントリクエスト
 /httpRequests/
+
+# Discord Rich Presenceの設定ファイル
+/discord.xml
+
+# 不要なやつ
+/modules.xml
